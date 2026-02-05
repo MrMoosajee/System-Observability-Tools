@@ -1,0 +1,12 @@
+INFO: 2026-02-05 10:00:01 - Application started successfully.
+WARNING: 2026-02-05 10:00:05 - Deprecated function 'old_api_call' used in module 'auth.py'.
+INFO: 2026-02-05 10:00:10 - User 'admin' logged in from 192.168.1.100.
+ERROR: 2026-02-05 10:00:15 - Database connection failed. Retrying in 5 seconds.
+INFO: 2026-02-05 10:00:20 - Processing user request ID: 12345.
+WARNING: 2026-02-05 10:00:22 - Low disk space detected on /var/log.
+ERROR: 2026-02-05 10:00:25 - Database connection failed. Retrying in 5 seconds.
+INFO: 2026-02-05 10:00:30 - Task 'data_sync' completed.
+ERROR: 2026-02-05 10:00:35 - Failed to connect: Remote host unreachable.
+DEBUG: 2026-02-05 10:00:40 - Debug message for internal use.
+ERROR: 2026-02-05 10:00:42 - Exception in thread 'main': NullPointerException
+INFO: 2026-02-05 10:00:45 - Report generated.
